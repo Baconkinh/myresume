@@ -17,6 +17,8 @@
             --bg-cream: #FDF9E0; /* Light cream background */
             --text-dark: #333333;
             --white: #FFFFFF;
+            --purple-main: #d8b4e2;
+            --green-main: #b5ead7;
         }
 
         /* Dark Mode Variables - Dreamy Midnight 🌙✨ */
@@ -56,12 +58,12 @@
             background-position: 0 0, 20px 20px;
             background-attachment: fixed;
             
-            /* Custom Cursors (using web standard images) */
-            cursor: url('https://cdn-icons-png.flaticon.com/32/1828/1828884.png'), auto; /* Default star cursor */
+            /* Custom Cursors */
+            cursor: url('https://cdn-icons-png.flaticon.com/32/1828/1828884.png'), auto; 
         }
 
         a, button, .tag, .section-card, .theme-toggle {
-            cursor: url('https://cdn-icons-png.flaticon.com/32/833/833472.png'), pointer; /* Heart pointer */
+            cursor: url('https://cdn-icons-png.flaticon.com/32/833/833472.png'), pointer;
         }
 
         h1, h2, h3 {
@@ -272,7 +274,7 @@
             transform: translateY(-3px);
         }
 
-        /* ----- PROJECTS ----- */
+        /* ----- PROJECTS & ACHIEVEMENTS ----- */
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -292,15 +294,9 @@
             transition: transform 0.2s, background-color 0.3s;
         }
         
-        .project-card.blue {
-            border-color: var(--blue-main);
-            box-shadow: 10px 10px 0px var(--pink-main);
-        }
-        
-        .project-card.purple {
-            border-color: #d8b4e2;
-            box-shadow: 10px 10px 0px #bca0c4;
-        }
+        .project-card.blue { border-color: var(--blue-main); box-shadow: 10px 10px 0px var(--pink-main); }
+        .project-card.purple { border-color: var(--purple-main); box-shadow: 10px 10px 0px #bca0c4; }
+        .project-card.green { border-color: var(--green-main); box-shadow: 10px 10px 0px #82c4aa; }
 
         .project-img {
             width: 100%;
@@ -308,15 +304,38 @@
             background-color: var(--bg-cream);
             object-fit: cover;
             border-bottom: 5px solid var(--pink-main);
-            transition: border-color 0.3s;
         }
         
-        .project-card.blue .project-img {
-            border-bottom-color: var(--blue-main);
+        .project-card.blue .project-img { border-bottom-color: var(--blue-main); }
+        .project-card.purple .project-img { border-bottom-color: var(--purple-main); }
+        .project-card.green .project-img { border-bottom-color: var(--green-main); }
+
+        /* สำหรับแกลลอรี่ภาพ 3 รูปของ ICPC */
+        .gallery-3 {
+            display: flex;
+            gap: 5px;
+            height: 250px;
+            background-color: var(--bg-cream);
+            border-bottom: 5px solid var(--purple-main);
         }
         
-        .project-card.purple .project-img {
-            border-bottom-color: #d8b4e2;
+        .gallery-3 .main-img {
+            flex: 2;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-3 .sub-img-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        
+        .gallery-3 .sub-img {
+            width: 100%;
+            height: 50%;
+            object-fit: cover;
         }
 
         .project-info {
@@ -327,22 +346,32 @@
         }
 
         .project-info h3 {
-            color: var(--blue-main);
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-        }
-        
-        .project-card.blue .project-info h3 {
             color: var(--pink-main);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
         }
         
-        .project-card.purple .project-info h3 {
-            color: #bca0c4;
-        }
+        .project-card.blue .project-info h3 { color: var(--blue-main); }
+        .project-card.purple .project-info h3 { color: #bca0c4; }
+        .project-card.green .project-info h3 { color: #4a9e80; }
 
         .project-info p {
             margin-bottom: 1.5rem;
             flex-grow: 1;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #fff3cd;
+            color: #856404;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            border: 2px solid #ffeeba;
         }
 
         .btn {
@@ -353,7 +382,7 @@
             padding: 12px 30px;
             border-radius: 30px;
             font-family: 'Fredoka One', cursive;
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             text-align: center;
             border: 3px solid var(--white);
             box-shadow: 4px 4px 0px var(--text-dark);
@@ -365,13 +394,9 @@
             box-shadow: 6px 6px 0px var(--text-dark);
         }
 
-        .btn.blue {
-            background-color: var(--blue-main);
-        }
-        
-        .btn.purple {
-            background-color: #d8b4e2;
-        }
+        .btn.blue { background-color: var(--blue-main); }
+        .btn.purple { background-color: #d8b4e2; }
+        .btn.green { background-color: var(--green-main); color: #333;}
 
         /* ----- CONTACT / LETS WORK TOGETHER ----- */
         .contact-section {
@@ -410,7 +435,6 @@
             color: var(--bg-cream);
         }
 
-        /* Cute Headphone Cat SVG in Contact */
         .contact-cat {
             width: 250px;
             margin: 0 auto;
@@ -442,18 +466,8 @@
             transform: translate(-2px, -2px);
             box-shadow: 7px 7px 0px var(--text-dark);
         }
-        
-        .theme-toggle:active {
-            transform: translate(2px, 2px);
-            box-shadow: 2px 2px 0px var(--text-dark);
-        }
 
         @media (max-width: 768px) {
-            h3 {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 5px;
-            }
             .contact-info {
                 flex-direction: column;
                 align-items: center;
@@ -470,26 +484,22 @@
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <a href="#achievements">Awards</a>
         </div>
     </nav>
 
     <!-- HERO SECTION -->
     <section class="hero" id="about">
-        
         <div class="hero-content">
             <h1>I'M<br>ATCHARA</h1>
             <p>Cybersecurity Analyst & Computer Engineering Student.<br>Detail-oriented student seeking a role to utilize strong problem-solving skills in vulnerability management, packet analysis, and defensive security operations.</p>
         </div>
-        
         <img src="images/dd.png" alt="Atchara" class="hero-image" onerror="this.src='https://placehold.co/300x300/FF90BB/FFFFFF?text=A'">
-        
     </section>
 
     <!-- EDUCATION & EXPERIENCE -->
     <section id="experience">
         <h2 class="section-title">Experience</h2>
-        
         <div class="timeline">
             <div class="timeline-item">
                 <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
@@ -537,7 +547,6 @@
     <!-- PROJECTS -->
     <section id="projects">
         <h2 class="section-title">Projects</h2>
-        
         <div class="projects-grid">
             
             <!-- Project 1 -->
@@ -552,7 +561,7 @@
 
             <!-- Project 2 -->
             <div class="project-card blue">
-                <img src="images/kufix.png" alt="KU FixIt" class="project-img">
+                <img src="images/kufix.png" alt="KU FixIt" class="project-img" onerror="this.src='https://placehold.co/600x400/FDF9E0/81CAD6?text=KU+FixIt+System&font=poppins'">
                 <div class="project-info">
                     <h3>KU FixIt</h3>
                     <p>A web-based dormitory maintenance reporting system built with Python, Flask, and SQLite. Features role-based access for students and admins.</p>
@@ -562,11 +571,74 @@
 
             <!-- Project 3 -->
             <div class="project-card purple">
-                <img src="images/obby.png" alt="Midnight Game" class="project-img">
+                <img src="images/obby.png" alt="Midnight Game" class="project-img" onerror="this.src='https://placehold.co/600x400/2c1b3d/d8b4e2?text=Midnight+(Obby)&font=poppins'">
                 <div class="project-info">
                     <h3>Midnight (Obby)</h3>
                     <p>A thrilling 3D obstacle course game developed in Unity. Navigate through challenging platforms under the mysterious midnight sky.</p>
                     <a href="project_midnight.html" target="_blank" class="btn purple">Explore Project</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATES -->
+    <section id="achievements" style="background-color: var(--white); border-top: 4px dashed var(--pink-main);">
+        <h2 class="section-title" style="color: var(--blue-main);">Achievements</h2>
+        <div class="projects-grid">
+            
+            <!-- Achievement 1: IT Specialist -->
+            <div class="project-card blue">
+                <!-- สี่เหลี่ยมสำหรับแทรกรูปในอนาคต (แก้ src ตรงนี้) -->
+                <img src="https://placehold.co/600x400/e3f5f8/81CAD6?text=IT+Specialist+Certificate" alt="IT Specialist Certificate" class="project-img">
+                <div class="project-info">
+                    <span class="badge">Perfect Score 1000/1000 🏆</span>
+                    <h3>Information Technology Specialist: Software Development</h3>
+                    <p>Successfully completed the Pearson VUE certification with a perfect score. Demonstrated absolute proficiency in Core Programming Concepts, Object-Oriented Programming (OOP), Web Applications, and Database Management.</p>
+                    <!-- ใส่ลิงก์ PDF หรือรูปเต็มตรง href -->
+                    <a href="#" target="_blank" class="btn blue"><i class="fas fa-certificate"></i> View Certificate</a>
+                </div>
+            </div>
+
+            <!-- Achievement 2: ICPC -->
+            <div class="project-card purple">
+                <!-- สี่เหลี่ยม 3 รูป สำหรับ ICPC (แก้ src ตรงนี้) -->
+                <div class="gallery-3">
+                    <img src="https://placehold.co/400x400/fce8f0/d8b4e2?text=ICPC+Main+Pic" class="main-img" alt="ICPC Main">
+                    <div class="sub-img-container">
+                        <img src="https://placehold.co/200x200/e3f5f8/81CAD6?text=Pic+2" class="sub-img" alt="ICPC Sub 1">
+                        <img src="https://placehold.co/200x200/FDF9E0/FF90BB?text=Pic+3" class="sub-img" alt="ICPC Sub 2">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="badge">National Finalist 🚀</span>
+                    <h3>International Collegiate Programming Contest (ICPC) 2026</h3>
+                    <p>Competed at the national level in the prestigious ICPC. Showcased advanced algorithmic thinking, data structure optimization, and high-pressure problem-solving skills in a competitive environment.</p>
+                    <a href="#" target="_blank" class="btn purple"><i class="fas fa-medal"></i> View Gallery</a>
+                </div>
+            </div>
+
+            <!-- Achievement 3: SECPlayground & Hackathon -->
+            <div class="project-card green">
+                <!-- สี่เหลี่ยมสำหรับแทรกรูปในอนาคต (แก้ src ตรงนี้) -->
+                <img src="https://placehold.co/600x400/b5ead7/4a9e80?text=Security+%26+Hackathon" alt="Hackathon Certificate" class="project-img">
+                <div class="project-info">
+                    <span class="badge">Participant 2024 💻</span>
+                    <h3>Basic Web Security & BangMod Hackathon</h3>
+                    <p>Completed the SECPlayground Web Security Training to reinforce defensive coding practices. Additionally, participated in the BangMod Hackathon, gaining hands-on experience in rapid prototyping and teamwork.</p>
+                    <a href="#" target="_blank" class="btn green"><i class="fas fa-shield-alt"></i> View Details</a>
+                </div>
+            </div>
+
+            <!-- Achievement 4: Unity -->
+            <div class="project-card">
+                <!-- สี่เหลี่ยมสำหรับแทรกรูปในอนาคต (แก้ src ตรงนี้) -->
+                <img src="https://placehold.co/600x400/fce8f0/FF90BB?text=Unity+Certificate" alt="Unity Certificate" class="project-img">
+                <div class="project-info">
+                    <span class="badge">Certified 2026 🎮</span>
+                    <h3>Certified Unity Basic: Game Development</h3>
+                    <p>Officially certified in game development fundamentals. Validated skills in 3D/2D game mechanics, interactive environments, asset management, and C# scripting within the Unity engine.</p>
+                    <a href="#" target="_blank" class="btn"><i class="fas fa-gamepad"></i> View Certificate</a>
                 </div>
             </div>
 
@@ -634,13 +706,117 @@
         }
     </script>
     
-    <!-- Fairy Dust Cursor Effect -->
-    <script type="module">
-        import { fairyDustCursor } from "https://unpkg.com/cursor-effects@latest/dist/esm.js";
-        
-        new fairyDustCursor({
-            colors: ["#FF90BB", "#81CAD6", "#fcf6bd", "#d8b4e2", "#b5ead7"], // Pastel colors!
-        });
+    <!-- Custom Slower Fairy Dust Cursor Effect -->
+    <script>
+        (function customFairyDustCursor() {
+            var possibleColors = ["#FF90BB", "#81CAD6", "#fcf6bd", "#d8b4e2", "#b5ead7"];
+            var width = window.innerWidth;
+            var height = window.innerHeight;
+            var cursor = { x: width / 2, y: height / 2 };
+            var particles = [];
+
+            function init() {
+                bindEvents();
+                loop();
+            }
+
+            function bindEvents() {
+                document.addEventListener('mousemove', onMouseMove);
+                document.addEventListener('touchmove', onTouchMove, {passive: true});
+                document.addEventListener('touchstart', onTouchMove, {passive: true});
+                window.addEventListener('resize', onWindowResize);
+            }
+
+            function onWindowResize(e) {
+                width = window.innerWidth;
+                height = window.innerHeight;
+            }
+
+            function onTouchMove(e) {
+                if( e.touches.length > 0 ) {
+                    for( var i = 0; i < e.touches.length; i++ ) {
+                        addParticle( e.touches[i].clientX, e.touches[i].clientY, possibleColors[Math.floor(Math.random()*possibleColors.length)]);
+                    }
+                }
+            }
+
+            function onMouseMove(e) {
+                cursor.x = e.clientX;
+                cursor.y = e.clientY;
+                addParticle( cursor.x, cursor.y, possibleColors[Math.floor(Math.random()*possibleColors.length)]);
+            }
+
+            function addParticle(x, y, color) {
+                var particle = new Particle();
+                particle.init(x, y, color);
+                particles.push(particle);
+            }
+
+            function updateParticles() {
+                for( var i = 0; i < particles.length; i++ ) {
+                    particles[i].update();
+                }
+                for( var i = particles.length -1; i >= 0; i-- ) {
+                    if( particles[i].lifeSpan < 0 ) {
+                        particles[i].die();
+                        particles.splice(i, 1);
+                    }
+                }
+            }
+
+            function loop() {
+                requestAnimationFrame(loop);
+                updateParticles();
+            }
+
+            function Particle() {
+                this.character = "★";
+                this.lifeSpan = 150;
+                this.initialStyles = {
+                    "position": "fixed",
+                    "display": "block",
+                    "pointerEvents": "none",
+                    "z-index": "10000000",
+                    "fontSize": "18px",
+                    "will-change": "transform"
+                };
+
+                this.init = function(x, y, color) {
+                    this.velocity = {
+                        x: (Math.random() < 0.5 ? -1 : 1) * (Math.random() / 2),
+                        y: 0.2 // ลอยช้าๆ
+                    };
+                    
+                    this.position = {x: x - 10, y: y - 20};
+                    this.initialStyles.color = color;
+                    this.element = document.createElement('span');
+                    this.element.innerHTML = this.character;
+                    
+                    for( var key in this.initialStyles ) {
+                        this.element.style[ key ] = this.initialStyles[ key ];
+                    }
+                    
+                    this.update();
+                    document.body.appendChild(this.element);
+                };
+
+                this.update = function() {
+                    this.position.x += this.velocity.x;
+                    this.position.y += this.velocity.y;
+                    this.lifeSpan--;
+                    
+                    var rotate = (150 - this.lifeSpan) * 2; 
+                    
+                    this.element.style.transform = "translate3d(" + this.position.x + "px," + this.position.y + "px, 0) scale(" + (this.lifeSpan / 150) + ") rotate(" + rotate + "deg)";
+                }
+
+                this.die = function() {
+                    this.element.parentNode.removeChild(this.element);
+                }
+            }
+
+            init();
+        })();
     </script>
 </body>
 </html>
