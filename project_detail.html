@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tournament of 5 Hearts - Details</title>
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800&family=Mali:wght@400;600;700&family=Kanit:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link rel="stylesheet" href="css/shared.css">
     <style>
         :root {
             /* Pastel Blue Theme Variables */
@@ -285,94 +284,52 @@
     </style>
 </head>
 <body>
-
-    <!-- Header area with cute gradient -->
     <header>
-        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Resume</a>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> <span data-i18n="back">Back to Resume</span></a>
     </header>
+    <div class="lang-toggle lang-fixed" role="button" tabindex="0" aria-label="Switch language / เปลี่ยนภาษา"><span class="opt" data-lang="th">TH</span><span class="opt" data-lang="en">EN</span></div>
 
     <div class="container">
-        
         <div class="section-card">
-            <!-- Game Title -->
             <h1 class="game-title">Tournament of 5 Hearts</h1>
-            
-            <!-- Main Cover Image -->
-            <img src="images/5hearth.png" alt="Tournament of 5 Hearts Cover" class="cover-image" onerror="this.src='https://placehold.co/800x450/eef7fc/72b2d6?text=Tournament+of+5+Hearts'">
+            <img src="images/5hearth.webp" alt="Tournament of 5 Hearts Cover" class="cover-image">
 
-            <!-- Download Section (itch.io inspired but cute) -->
             <div class="download-section">
-                <div class="game-status-text">🎮 A downloadable game for Windows and macOS 🌟</div>
-                <div>
-                    <a href="#" class="download-btn"><i class="fas fa-download"></i> Download Now</a>
-                    <span class="price-text">Name your own price ♡</span>
-                </div>
+                <div class="game-status-text" data-i18n="h5_status"></div>
+                <div><span class="download-btn is-disabled" aria-disabled="true"><i class="fas fa-download"></i> <span data-i18n="h5_dl"></span></span></div>
             </div>
 
-            <!-- Screenshots Gallery (itch.io Layout) -->
             <div class="gallery-grid">
-                <!-- Large main image on the left -->
-                <div class="gallery-main">
-                    <img src="images/5hearth.png" alt="Gameplay 1" class="screenshot" style="height: 100%;">
-                </div>
-                
-                <!-- Stacked smaller images on the right -->
+                <div class="gallery-main"><img src="images/5hearth.webp" alt="Gameplay 1" class="screenshot" style="height:100%"></div>
                 <div class="gallery-side">
-                    <img src="images/gameplay5hearth.png" alt="Combat Screen" class="screenshot">
-                    <img src="images/character5hearth.png" alt="Character Select" class="screenshot">
-                    <img src="images/world5hearth.png" alt="World Map" class="screenshot">
+                    <img src="images/gameplay5hearth.webp" alt="Combat Screen" class="screenshot">
+                    <img src="images/character5hearth.webp" alt="Character Select" class="screenshot">
+                    <img src="images/world5hearth.webp" alt="World Map" class="screenshot">
                 </div>
             </div>
 
-            <!-- Description Area -->
             <div class="description-area">
-                <h2><i class="fas fa-star"></i> About the Game</h2>
-                <p>
-                    <strong>Tournament of 5 Hearts</strong> is a retro-inspired, turn-based RPG built entirely in Java using the FXGL engine. 
-                    Dive into a beautifully pixelated world where you must gather the fragments of the five legendary hearts to restore balance to the realm.
-                </p>
-                <p>
-                    Engage in strategic, classic turn-based combat. Build your party, manage your resources carefully, and exploit enemy weaknesses. 
-                    With custom character creation, you can tailor your heroes to fit your playstyle.
-                </p>
+                <h2><i class="fas fa-star"></i> <span data-i18n="d_about_game"></span></h2>
+                <p data-i18n="h5_p1"></p>
+                <p data-i18n="h5_p2"></p>
 
-                <h2><i class="fas fa-magic"></i> Features</h2>
+                <h2><i class="fas fa-magic"></i> <span data-i18n="d_features"></span></h2>
                 <ul class="cute-list">
-                    <li>Classic turn-based RPG combat system.</li>
-                    <li>Custom character creation with unique stats and abilities.</li>
-                    <li>Charming pixel-art aesthetic and atmospheric soundtrack.</li>
-                    <li>Built from scratch using Java and FXGL.</li>
+                    <li data-i18n="h5_f1"></li><li data-i18n="h5_f2"></li><li data-i18n="h5_f3"></li><li data-i18n="h5_f4"></li>
                 </ul>
 
-                <!-- Metadata Table (itch.io style data, cute styling) -->
-                <table class="metadata-table">
-                    <tbody>
-                        <tr>
-                            <td>Status</td>
-                            <td>In development 🛠️</td>
-                        </tr>
-                        <tr>
-                            <td>Author</td>
-                            <td><a href="https://github.com/Baconkinh" target="_blank">Atchara Dangdee (Baconkinh)</a></td>
-                        </tr>
-                        <tr>
-                            <td>Genre</td>
-                            <td>Role Playing, Turn-based Strategy</td>
-                        </tr>
-                        <tr>
-                            <td>Tags</td>
-                            <td>2D, Pixel Art, RPG, Java, FXGL, Singleplayer</td>
-                        </tr>
-                        <tr>
-                            <td>Languages</td>
-                            <td>English</td>
-                        </tr>
-                    </tbody>
-                </table>
+                <table class="metadata-table"><tbody>
+                    <tr><td data-i18n="h5_k_status"></td><td data-i18n="h5_v_status"></td></tr>
+                    <tr><td data-i18n="h5_k_author"></td><td><a href="https://github.com/Baconkinh" target="_blank" rel="noopener">Atchara Dangdee (Baconkinh)</a></td></tr>
+                    <tr><td data-i18n="h5_k_genre"></td><td data-i18n="h5_v_genre"></td></tr>
+                    <tr><td data-i18n="h5_k_tags"></td><td>2D, Pixel Art, RPG, Java, FXGL, Singleplayer</td></tr>
+                    <tr><td data-i18n="h5_k_lang"></td><td data-i18n="h5_v_lang"></td></tr>
+                </tbody></table>
             </div>
-            
-        </div> <!-- End of section-card -->
-    </div> <!-- End of container -->
+        </div>
+    </div>
 
+    <script src="js/strings.js"></script>
+    <script src="js/lang.js"></script>
 </body>
 </html>

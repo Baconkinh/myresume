@@ -1,0 +1,21 @@
+/* Shared by every page: language toggle, Thai fonts, small helpers */
+html[lang="th"] body,
+html[lang="th"] h1, html[lang="th"] h2, html[lang="th"] h3, html[lang="th"] h4,
+html[lang="th"] p, html[lang="th"] li, html[lang="th"] td, html[lang="th"] label,
+html[lang="th"] select, html[lang="th"] .btn, html[lang="th"] .badge,
+html[lang="th"] .skill-tag, html[lang="th"] .back-btn, html[lang="th"] .download-btn,
+html[lang="th"] .action-btn, html[lang="th"] .chip {
+  font-family: 'Mali', 'Kanit', sans-serif;
+}
+
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: 0; padding: 3px;
+  border: 3px solid #ff90bb; border-radius: 999px; background: #fff;
+  font: 800 .85rem/1 'Poppins', sans-serif; cursor: pointer; user-select: none;
+}
+.lang-toggle .opt { padding: 7px 12px; border-radius: 999px; color: #81cad6; transition: all .2s; }
+.lang-toggle .opt.on { background: #ff90bb; color: #fff; }
+.lang-fixed { position: fixed; top: 14px; right: 14px; z-index: 2000; }
+
+.is-disabled { opacity: .55; pointer-events: none; filter: grayscale(.25); }
+.hidden { display: none !important; }
