@@ -17,6 +17,7 @@ window.STR = {
   sec_exp:      { en: "Experience", th: "ประสบการณ์" },
   sec_edu:      { en: "Education",  th: "การศึกษา" },
   sec_skills:   { en: "My Skills",  th: "ทักษะของฉัน" },
+  sec_courses:  { en: "Relevant Coursework", th: "วิชาที่เกี่ยวข้อง" },
   sec_interest: { en: "Areas I'm exploring", th: "สายที่กำลังสนใจ" },
   dl_resume:    { en: "Download resume (PDF)", th: "ดาวน์โหลดเรซูเม่ (PDF)" },
   sec_works:    { en: "Works & Awards", th: "ผลงานและรางวัล" },
@@ -127,5 +128,93 @@ window.STR = {
   mn_k_gen:  { en: "🎮 Genre", th: "🎮 แนวเกม" },
   mn_v_gen:  { en: "Platformer, Obby, Action", th: "แพลตฟอร์มเมอร์, Obby, แอ็กชัน" },
   mn_k_plat: { en: "📌 Platform", th: "📌 แพลตฟอร์ม" },
-  mn_v_plat: { en: "Windows, WebGL (Browser)", th: "Windows, WebGL (เบราว์เซอร์)" }
+  mn_v_plat: { en: "Windows, WebGL (Browser)", th: "Windows, WebGL (เบราว์เซอร์)" },
+
+  // ---------- ESP32 Embedded Systems ----------
+  es_sub:    { en: "Embedded Systems course labs & final project, Kasetsart University 🔌", th: "แล็บวิชาระบบฝังตัวและโปรเจกต์ปลายภาค มหาวิทยาลัยเกษตรศาสตร์ 🔌" },
+  es_status: { en: "🔌 Built with PlatformIO, Wokwi & C++ — pair project", th: "🔌 พัฒนาด้วย PlatformIO, Wokwi และ C++ — งานคู่กับเพื่อน" },
+  es_shots:  { en: "📷 Code snippets and circuit photos coming soon.", th: "📷 ภาพโค้ดและวงจรจะเพิ่มภายหลัง" },
+  es_p1: {
+    en: "A series of course labs on the <strong>ESP32</strong> microcontroller, built with <strong>PlatformIO</strong> and simulated in <strong>Wokwi</strong>, covering SPI and I2C communication and driving an OLED display.",
+    th: "ชุดแล็บในรายวิชาระบบฝังตัวโดยใช้ไมโครคอนโทรลเลอร์ <strong>ESP32</strong> พัฒนาด้วย <strong>PlatformIO</strong> และจำลองการทำงานด้วย <strong>Wokwi</strong> ครอบคลุมการสื่อสารแบบ SPI และ I2C รวมถึงการควบคุมจอ OLED"
+  },
+  es_p2: {
+    en: "The final project reads live data from a DHT22 temperature/humidity sensor and a potentiometer, displays the values on an SSD1306 OLED screen, and drives an LED with PWM in both Auto and Manual modes. Built as pair work with a classmate — I wired and tested the physical circuits myself.",
+    th: "โปรเจกต์ปลายภาคอ่านค่าจากเซนเซอร์อุณหภูมิ/ความชื้น DHT22 และ potentiometer แบบเรียลไทม์ แสดงผลบนจอ OLED SSD1306 และควบคุม LED ด้วย PWM ทั้งโหมด Auto และ Manual ทำเป็นงานคู่กับเพื่อน โดยฉันเป็นคนต่อวงจรและทดสอบวงจรจริงด้วยตัวเอง"
+  },
+  es_f_h: { en: "Key Features", th: "ฟีเจอร์หลัก" },
+  es_f1: { en: "<strong>Live Sensing:</strong> reads temperature and humidity from a DHT22 sensor in real time.", th: "<strong>Live Sensing:</strong> อ่านค่าอุณหภูมิและความชื้นจากเซนเซอร์ DHT22 แบบเรียลไทม์" },
+  es_f2: { en: "<strong>OLED Display:</strong> shows sensor and potentiometer readings on an SSD1306 screen via I2C.", th: "<strong>OLED Display:</strong> แสดงค่าจากเซนเซอร์และ potentiometer บนจอ SSD1306 ผ่าน I2C" },
+  es_f3: { en: "<strong>PWM LED Control:</strong> switch between Auto (sensor-driven) and Manual brightness modes.", th: "<strong>PWM LED Control:</strong> สลับโหมดควบคุม LED ได้ทั้งแบบ Auto (ตามเซนเซอร์) และ Manual" },
+  es_f4: { en: "<strong>Hands-on Wiring:</strong> designed and wired the physical circuit as part of pair work.", th: "<strong>Hands-on Wiring:</strong> ออกแบบและต่อวงจรจริงด้วยตัวเองในงานคู่" },
+  es_k_course: { en: "📚 Course", th: "📚 รายวิชา" },
+  es_v_course: { en: "Embedded Systems Labs & Final Project", th: "แล็บระบบฝังตัวและโปรเจกต์ปลายภาค" },
+  es_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  es_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  es_v_type:   { en: "Embedded Hardware (Pair Project, Course Work)", th: "ฮาร์ดแวร์ฝังตัว (งานคู่, งานในวิชาเรียน)" },
+
+  // ---------- Advanced Hardware Cache Simulator ----------
+  cs_sub:    { en: "Interactive CPU Cache Memory Simulator, group project 🧠", th: "เครื่องมือจำลองหน่วยความจำแคช CPU แบบโต้ตอบ โปรเจกต์กลุ่ม 🧠" },
+  cs_status: { en: "🧠 Built with Python & Streamlit — group project", th: "🧠 พัฒนาด้วย Python และ Streamlit — โปรเจกต์กลุ่ม" },
+  cs_shots:  { en: "📷 Dashboard screenshots and source link coming soon.", th: "📷 ภาพหน้าจอแดชบอร์ดและลิงก์ซอร์สโค้ดจะเพิ่มภายหลัง" },
+  cs_p1: {
+    en: "An interactive web tool built with <strong>Python</strong> and <strong>Streamlit</strong> that simulates CPU cache memory for learning purposes, developed as a group project for Computer Architecture and Organization.",
+    th: "เครื่องมือเว็บแบบโต้ตอบที่พัฒนาด้วย <strong>Python</strong> และ <strong>Streamlit</strong> เพื่อจำลองหน่วยความจำแคชของ CPU สำหรับการเรียนรู้ เป็นโปรเจกต์กลุ่มของวิชาสถาปัตยกรรมคอมพิวเตอร์และการจัดองค์การ"
+  },
+  cs_p2: {
+    en: "Users can configure cache size, block size and associativity (direct-mapped, set-associative, or fully associative), choose an LRU or random replacement policy, and watch hits, misses, and the CPU-Cache-RAM data flow update live on a dashboard.",
+    th: "ผู้ใช้สามารถปรับขนาดแคช ขนาดบล็อก และ Associativity (Direct-mapped, Set-associative หรือ Fully associative) เลือกนโยบายแทนที่แบบ LRU หรือสุ่ม แล้วดู Hit/Miss และการไหลของข้อมูลระหว่าง CPU-Cache-RAM อัปเดตแบบเรียลไทม์บนแดชบอร์ด"
+  },
+  cs_f_h: { en: "Key Features", th: "ฟีเจอร์หลัก" },
+  cs_f1: { en: "<strong>Configurable Cache:</strong> set cache size, block size and associativity.", th: "<strong>Configurable Cache:</strong> ปรับขนาดแคช ขนาดบล็อก และ Associativity ได้เอง" },
+  cs_f2: { en: "<strong>Replacement Policies:</strong> switch between LRU and random replacement.", th: "<strong>Replacement Policies:</strong> เลือกนโยบายแทนที่แบบ LRU หรือสุ่ม" },
+  cs_f3: { en: "<strong>Live Hit/Miss Dashboard:</strong> see cache performance update in real time.", th: "<strong>Live Hit/Miss Dashboard:</strong> ดูผลลัพธ์ Hit/Miss อัปเดตแบบเรียลไทม์" },
+  cs_f4: { en: "<strong>Data Flow Visualization:</strong> watch how data moves between CPU, cache and RAM.", th: "<strong>Data Flow Visualization:</strong> แสดงภาพการไหลของข้อมูลระหว่าง CPU, แคช และ RAM" },
+  cs_k_course: { en: "📚 Course", th: "📚 รายวิชา" },
+  cs_v_course: { en: "Computer Architecture and Organization", th: "สถาปัตยกรรมคอมพิวเตอร์และการจัดองค์การ" },
+  cs_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  cs_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  cs_v_type:   { en: "Educational Web Tool (Group Project, Course Work)", th: "เว็บทูลเพื่อการเรียนรู้ (โปรเจกต์กลุ่ม, งานในวิชาเรียน)" },
+
+  // ---------- WEP/RC4 Keystream Attack Lab ----------
+  wl_sub:    { en: "Cryptanalysis lab, Data Communications and Computer Networks 🔐", th: "แลปวิเคราะห์การเข้ารหัส วิชา Data Communications and Computer Networks 🔐" },
+  wl_status: { en: "🔐 Written in Python & multi-threaded C++ — course lab", th: "🔐 เขียนด้วย Python และ C++ แบบ multi-threaded — แลปในวิชา" },
+  wl_note:   { en: "⚠️ The lab's own data and solution code are kept private, since the same exercise may be reused for future classes.", th: "⚠️ ข้อมูลโจทย์และโค้ดคำตอบไม่เปิดเผย เผื่ออาจารย์นำโจทย์เดิมไปใช้สอนรุ่นถัดไป" },
+  wl_p1: {
+    en: "A lab exploring how the <strong>WEP</strong> wireless security protocol can be broken through its use of <strong>RC4</strong> stream cipher. Given a known plaintext/ciphertext pair, the RC4 keystream can be recovered simply by XOR-ing the two together.",
+    th: "แลปที่สำรวจจุดอ่อนของโปรโตคอลความปลอดภัยไร้สาย <strong>WEP</strong> ซึ่งเกิดจากการใช้ stream cipher แบบ <strong>RC4</strong> เมื่อรู้คู่ plaintext/ciphertext ก็สามารถดึง RC4 keystream ออกมาได้ด้วยการ XOR ทั้งสองค่าเข้าด้วยกัน"
+  },
+  wl_p2: {
+    en: "With the keystream and the public IV known, the remaining 5-byte pre-shared key was recovered by brute force: re-running RC4's Key Scheduling Algorithm (KSA) and Pseudo-Random Generation Algorithm (PRGA) for each candidate key and comparing the resulting keystream. A single-threaded Python version was used to verify the logic, then a multi-threaded C++ version was written to search the keyspace faster.",
+    th: "เมื่อรู้ keystream และ IV ที่เป็นค่าสาธารณะแล้ว ที่เหลือคือ brute-force หา pre-shared key ยาว 5 ไบต์ โดยรัน Key Scheduling Algorithm (KSA) และ Pseudo-Random Generation Algorithm (PRGA) ของ RC4 ซ้ำสำหรับคีย์ที่เดาแต่ละตัว แล้วเทียบ keystream ที่ได้ ใช้ Python เวอร์ชันเดียว thread เพื่อตรวจสอบตรรกะ จากนั้นเขียน C++ แบบ multi-threaded เพื่อค้นหาในพื้นที่คีย์ได้เร็วขึ้น"
+  },
+  wl_f_h: { en: "Key Concepts", th: "แนวคิดหลัก" },
+  wl_f1: { en: "<strong>Known-plaintext Attack:</strong> recovering a stream cipher's keystream from PT XOR CT.", th: "<strong>Known-plaintext Attack:</strong> ดึง keystream ของ stream cipher จาก PT XOR CT" },
+  wl_f2: { en: "<strong>RC4 Internals:</strong> implemented the KSA and PRGA algorithms from scratch.", th: "<strong>RC4 Internals:</strong> เขียนอัลกอริทึม KSA และ PRGA ขึ้นเองตั้งแต่ต้น" },
+  wl_f3: { en: "<strong>Brute Force Search:</strong> tested candidate keys against the recovered keystream.", th: "<strong>Brute Force Search:</strong> ทดสอบคีย์ที่เป็นไปได้เทียบกับ keystream ที่ดึงออกมา" },
+  wl_f4: { en: "<strong>Multi-threading:</strong> split the keyspace across CPU threads to speed up the search.", th: "<strong>Multi-threading:</strong> แบ่งพื้นที่คีย์ไปรันบนหลาย thread เพื่อให้ค้นหาเร็วขึ้น" },
+  wl_k_course: { en: "📚 Course", th: "📚 รายวิชา" },
+  wl_v_course: { en: "Data Communications and Computer Networks", th: "Data Communications and Computer Networks" },
+  wl_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  wl_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  wl_v_type:   { en: "Cryptanalysis Lab (Course Work)", th: "แลปวิเคราะห์การเข้ารหัส (งานในวิชาเรียน)" },
+
+  // ---------- High School Python & Arduino Projects ----------
+  hs_sub:    { en: "A few small projects from high school 🎒", th: "โปรเจกต์เล็กๆ สมัยมัธยม 🎒" },
+  hs_status: { en: "🎒 Python & Arduino, built for fun and school assignments", th: "🎒 Python และ Arduino ทำเล่นและทำส่งงานโรงเรียน" },
+  hs_note:   { en: "⚠️ No photos here — the original pictures include classmates and teachers.", th: "⚠️ ไม่มีรูปประกอบ เพราะรูปต้นฉบับมีเพื่อนและคุณครูอยู่ด้วย" },
+  hs_p1: {
+    en: "A handful of small projects from high school, built with <strong>Python</strong> and <strong>Arduino</strong> for class assignments and personal practice.",
+    th: "โปรเจกต์เล็กๆ หลายชิ้นสมัยเรียนมัธยม สร้างด้วย <strong>Python</strong> และ <strong>Arduino</strong> ทั้งทำส่งงานและฝึกฝนเอง"
+  },
+  hs_f_h: { en: "Projects", th: "โปรเจกต์" },
+  hs_f1: { en: "<strong>Fish Species Detector:</strong> used YOLOv5 to detect and count fish species in images.", th: "<strong>ตรวจจับชนิดปลา:</strong> ใช้ YOLOv5 ตรวจจับและนับชนิดปลาในภาพ" },
+  hs_f2: { en: "<strong>Area Calculator:</strong> a Tkinter GUI that calculates the area of simple shapes.", th: "<strong>คำนวณพื้นที่:</strong> โปรแกรม GUI ด้วย Tkinter สำหรับคำนวณพื้นที่รูปทรงพื้นฐาน" },
+  hs_f3: { en: "<strong>QR Code Generator:</strong> a simple Python script that generates QR codes.", th: "<strong>สร้าง QR Code:</strong> สคริปต์ Python สร้าง QR code อย่างง่าย" },
+  hs_f4: { en: "<strong>Arduino Fire Alarm:</strong> reads a thermistor and lights an LED above 90 °C.", th: "<strong>เตือนไฟไหม้ด้วย Arduino:</strong> อ่านค่าจาก thermistor แล้วเปิดไฟ LED เมื่ออุณหภูมิเกิน 90 องศาเซลเซียส" },
+  hs_k_period: { en: "📅 Period", th: "📅 ช่วงเวลา" },
+  hs_v_period: { en: "High School", th: "สมัยมัธยมศึกษา" },
+  hs_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  hs_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  hs_v_type:   { en: "Personal / School Assignments", th: "ทำเล่น / งานโรงเรียน" }
 };

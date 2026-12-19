@@ -17,6 +17,10 @@
   function renderTimeline() {
     $('#expList').innerHTML = window.EXPERIENCE.map(function (e) { return tl(e, false); }).join('');
     $('#eduList').innerHTML = window.EDUCATION.map(function (e) { return tl(e, true); }).join('');
+    $('#courseList').innerHTML = (window.COURSEWORK || []).map(function (s, i) {
+      var alt = i % 2 ? ' style="background-color:var(--blue-main);box-shadow:4px 4px 0 var(--pink-main)"' : ' style="background-color:var(--pink-main);box-shadow:4px 4px 0 var(--blue-main)"';
+      return '<div class="skill-tag"' + alt + '>' + esc(pick(s)) + '</div>';
+    }).join('');
     $('#interestList').innerHTML = (window.INTERESTS || []).map(function (s, i) {
       var alt = i % 2 ? ' style="background-color:var(--blue-main);box-shadow:4px 4px 0 var(--pink-main)"' : ' style="background-color:var(--pink-main);box-shadow:4px 4px 0 var(--blue-main)"';
       return '<div class="skill-tag"' + alt + '>' + esc(pick(s)) + '</div>';

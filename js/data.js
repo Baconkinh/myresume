@@ -17,8 +17,8 @@ window.EXPERIENCE = [
     org:   { en: "Kasetsart University, Sriracha", th: "มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา" },
     period:{ en: "2025 – Present", th: "2025 – ปัจจุบัน" },
     desc:  {
-      en: "Served as a teaching assistant for 3 consecutive semesters, acting as the primary liaison. Provided on-site IT support and managed administrative workflows using MS Office.",
-      th: "เป็นผู้ช่วยสอนต่อเนื่อง 3 ภาคการศึกษา ทำหน้าที่ผู้ประสานงานหลัก ดูแลงานสนับสนุนด้าน IT หน้างาน และจัดการงานเอกสารด้วย MS Office"
+      en: "Served as a teaching assistant for 3 consecutive semesters (around 120 students per section), acting as the primary liaison. Provided on-site IT support and managed administrative workflows using MS Office.",
+      th: "เป็นผู้ช่วยสอนต่อเนื่อง 3 ภาคการศึกษา (นิสิตประมาณ 120 คนต่อเซค) ทำหน้าที่ผู้ประสานงานหลัก ดูแลงานสนับสนุนด้าน IT หน้างาน และจัดการงานเอกสารด้วย MS Office"
     }
   },
   {
@@ -27,8 +27,8 @@ window.EXPERIENCE = [
     org:   { en: "Quantummodus – Sriracha", th: "Quantummodus – ศรีราชา" },
     period:{ en: "Sep 2024 – Jun 2025", th: "ก.ย. 2024 – มิ.ย. 2025" },
     desc:  {
-      en: "Instructed children in fundamental robotics and programming concepts using LEGO education boards. Designed hands-on activities to foster logical thinking and problem-solving skills.",
-      th: "สอนหุ่นยนต์และแนวคิดการเขียนโปรแกรมเบื้องต้นให้เด็กๆ ด้วยบอร์ด LEGO Education ออกแบบกิจกรรมลงมือทำเพื่อฝึกการคิดเชิงตรรกะและการแก้ปัญหา"
+      en: "Instructed groups of about 8–10 children in fundamental robotics and programming concepts using LEGO education boards. Designed hands-on activities to foster logical thinking and problem-solving skills.",
+      th: "สอนหุ่นยนต์และแนวคิดการเขียนโปรแกรมเบื้องต้นให้เด็กกลุ่มละประมาณ 8–10 คน ด้วยบอร์ด LEGO Education ออกแบบกิจกรรมลงมือทำเพื่อฝึกการคิดเชิงตรรกะและการแก้ปัญหา"
     }
   }
 ];
@@ -48,15 +48,15 @@ window.EDUCATION = [
     title: { en: "Master of Computer Engineering", th: "วิศวกรรมศาสตรมหาบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์" },
     org:   { en: "Kasetsart University (Expected 2028)", th: "มหาวิทยาลัยเกษตรศาสตร์ (คาดว่าจบ 2028)" },
     desc:  {
-      en: "Currently studying computer engineering, with a focus on software development and network architecture.",
-      th: "กำลังศึกษาวิศวกรรมคอมพิวเตอร์ เน้นการพัฒนาซอฟต์แวร์และสถาปัตยกรรมเครือข่าย"
+      en: "Planned graduate continuation after the bachelor's degree, to pursue deeper specialization in computer engineering.",
+      th: "แผนศึกษาต่อระดับบัณฑิตศึกษาหลังจบปริญญาตรี เพื่อเจาะลึกด้านวิศวกรรมคอมพิวเตอร์เพิ่มเติม"
     }
   }
 ];
 
 window.SKILLS = [
   "Python", "Java", "C++", "C#", "Flask", "MySQL", "SQLite",
-  "Unity", "Figma", "Tinkercad", "Arduino", "Wireshark", "OWASP ZAP", "MS Office",
+  "Unity", "Figma", "Tinkercad", "Arduino", "ESP32", "Streamlit", "Flutter", "Wireshark", "OWASP ZAP", "MS Office",
   { en: "Problem Solving", th: "การแก้ปัญหา" }
 ];
 
@@ -65,6 +65,21 @@ window.INTERESTS = [
   { en: "Cybersecurity", th: "ความมั่นคงปลอดภัยไซเบอร์" },
   { en: "Embedded Systems", th: "ระบบฝังตัว (Embedded)" },
   { en: "Networking", th: "เครือข่าย (Networking)" }
+];
+
+// วิชาที่เกี่ยวข้อง (เฉพาะวิชาที่เรียนจบแล้ว ไม่แสดงเกรด) / relevant completed coursework
+window.COURSEWORK = [
+  { en: "Introduction to Embedded Systems", th: "ระบบฝังตัวเบื้องต้น" },
+  { en: "Embedded Systems Laboratory", th: "ปฏิบัติการระบบฝังตัว" },
+  { en: "Digital Systems Design", th: "การออกแบบระบบดิจิทัล" },
+  { en: "Computer Architecture and Organization", th: "สถาปัตยกรรมและการจัดระบบคอมพิวเตอร์" },
+  { en: "Data Communications and Computer Networks", th: "การสื่อสารข้อมูลและเครือข่ายคอมพิวเตอร์" },
+  { en: "Wireless and Mobile Networks", th: "เครือข่ายไร้สายและเคลื่อนที่" },
+  { en: "Operating Systems", th: "ระบบปฏิบัติการ" },
+  { en: "Algorithm Design and Analysis", th: "การออกแบบและวิเคราะห์ขั้นตอนวิธี" },
+  { en: "Abstract Data Types and Problem Solving", th: "แบบชนิดข้อมูลนามธรรมและการแก้ปัญหา" },
+  { en: "Database Systems", th: "ระบบฐานข้อมูล" },
+  { en: "Application Development", th: "การพัฒนาโปรแกรมประยุกต์" }
 ];
 
 window.WORKS = [
@@ -116,6 +131,57 @@ window.WORKS = [
     links: []
   },
 
+  {
+    id: "esp32", type: "project", year: 2026, color: "blue", icon: "fa-temperature-half",
+    img: null,
+    badge: { en: "Embedded 🔌", th: "Embedded 🔌" },
+    title: { en: "ESP32 Embedded Systems Labs & Final Project", th: "แล็บระบบฝังตัว ESP32 และโปรเจกต์ปลายภาค" },
+    desc: {
+      en: "Course lab series on ESP32 with PlatformIO and Wokwi, covering SPI, I2C and OLED displays, done as pair work with a classmate; I wired the circuits and we shared the rest of the work. The final project reads a DHT22 temperature/humidity sensor and a potentiometer, shows live values on an SSD1306 OLED, and drives an LED with PWM in Auto and Manual modes.",
+      th: "ชุดแล็บในรายวิชาระบบฝังตัวด้วย ESP32 ผ่าน PlatformIO และ Wokwi ครอบคลุม SPI, I2C และจอ OLED ทำเป็นงานคู่กับเพื่อน โดยฉันเป็นคนต่อวงจรและแบ่งงานส่วนที่เหลือกับเพื่อน โปรเจกต์ปลายภาคอ่านเซนเซอร์อุณหภูมิ/ความชื้น DHT22 และ potentiometer แสดงค่าบนจอ OLED SSD1306 และควบคุม LED ด้วย PWM ทั้งโหมด Auto และ Manual"
+    },
+    tags: ["ESP32", "C++", "PlatformIO"],
+    links: [{ href: "project_esp32.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
+  {
+    id: "cachesim", type: "project", year: 2026, color: "purple", icon: "fa-memory",
+    img: null,
+    badge: { en: "Computer Architecture 🧠", th: "สถาปัตยกรรมคอมพิวเตอร์ 🧠" },
+    title: { en: "Advanced Hardware Cache Simulator", th: "Advanced Hardware Cache Simulator" },
+    desc: {
+      en: "A group project: an interactive web tool that simulates CPU cache memory for learning. Configure cache size, block size, associativity (direct-mapped, set-associative, fully associative) and LRU or random replacement, then watch hits, misses and the CPU-Cache-RAM data flow in a live dashboard.",
+      th: "โปรเจกต์กลุ่ม: เครื่องมือเว็บแบบโต้ตอบที่จำลองหน่วยความจำแคชของ CPU เพื่อการเรียนรู้ ปรับขนาดแคช ขนาดบล็อก Associativity (Direct-mapped, Set-associative, Fully associative) และนโยบายแทนที่แบบ LRU หรือสุ่ม แล้วดู Hit/Miss และการไหลของข้อมูลระหว่าง CPU-Cache-RAM บน dashboard แบบเรียลไทม์"
+    },
+    tags: ["Python", "Streamlit", "Hardware"],
+    links: [{ href: "project_cachesim.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
+
+  {
+    id: "wep-rc4-lab", type: "project", year: 2026, color: "blue", icon: "fa-lock",
+    img: null,
+    badge: { en: "Course Lab", th: "แลปในวิชา" },
+    title: { en: "WEP/RC4 Keystream Attack Lab", th: "แลปโจมตี WEP/RC4 หา Pre-shared Key" },
+    desc: {
+      en: "Lab for Data Communications and Computer Networks. Recovered the RC4 keystream from a known plaintext/ciphertext pair, then brute-forced the 5-byte pre-shared key using the IV. Wrote both a Python version and a faster multi-threaded C++ version.",
+      th: "แลปวิชา Data Communications and Computer Networks ดึง RC4 keystream จาก plaintext/ciphertext ที่รู้ค่า แล้ว brute-force หา pre-shared key 5 ไบต์จาก IV เขียนทั้งเวอร์ชัน Python และเวอร์ชัน C++ แบบ multi-threaded ที่เร็วกว่า"
+    },
+    tags: ["Python", "C++", "Multi-threading", "Cryptography"],
+    links: [{ href: "project_wep-rc4-lab.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
+
+  {
+    id: "hsprojects", type: "project", year: 2023, color: "green", icon: "fa-code",
+    img: null,
+    badge: { en: "High School 🎒", th: "สมัยมัธยม 🎒" },
+    title: { en: "High School Python & Arduino Projects", th: "โปรเจกต์ Python และ Arduino สมัยมัธยม" },
+    desc: {
+      en: "Small projects from high school: a YOLOv5 detector that identifies and counts fish species, a Tkinter GUI that calculates areas, a QR-code generator, and an Arduino fire alarm that lights an LED above 90 °C.",
+      th: "โปรเจกต์เล็กๆ สมัยมัธยม ได้แก่ ระบบตรวจจับและนับชนิดปลาด้วย YOLOv5, โปรแกรม GUI คำนวณพื้นที่ด้วย Tkinter, โปรแกรมสร้าง QR code และอุปกรณ์เตือนไฟไหม้ด้วย Arduino ที่เปิดไฟ LED เมื่ออุณหภูมิเกิน 90 องศาเซลเซียส"
+    },
+    tags: ["Python", "YOLOv5", "Arduino"],
+    links: [{ href: "project_hsprojects.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
+
   /* -------------------------- AWARDS -------------------------- */
   {
     id: "cpe-shirt-2025", type: "award", year: 2025, color: "green", icon: "fa-shirt",
@@ -132,15 +198,15 @@ window.WORKS = [
   },
   {
     id: "icpc2026", type: "award", year: 2026, color: "purple", icon: "fa-medal",
-    img: null, images: null,
-    badge: { en: "National Finalist 🚀", th: "เข้ารอบชิงระดับชาติ 🚀" },
+    img: "images/icpc-team.webp", images: null,
+    badge: { en: "National Round Participant 🚀", th: "เข้าร่วมแข่งขันระดับชาติ 🚀" },
     title: { en: "International Collegiate Programming Contest (ICPC) 2026", th: "การแข่งขันเขียนโปรแกรมระดับมหาวิทยาลัยนานาชาติ (ICPC) 2026" },
     desc: {
-      en: "Competed at the national level in ICPC, working on algorithmic thinking, data structure optimization, and problem-solving under time pressure.",
-      th: "เข้าแข่งขัน ICPC ระดับประเทศ ใช้ทักษะการคิดเชิงอัลกอริทึม การเลือกโครงสร้างข้อมูล และการแก้ปัญหาภายใต้เวลาจำกัด"
+      en: "Competed in ICPC with Team Fractsidus (Kasetsart University, Sriracha Campus), from the Eastern Regional Contest on 19 July 2026 to the national level. Practised algorithmic thinking, data structure optimization, and problem-solving under time pressure.",
+      th: "แข่งขัน ICPC ในนามทีม Fractsidus (มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา) ตั้งแต่รอบภาคตะวันออกเมื่อ 19 ก.ค. 2026 จนถึงระดับประเทศ ใช้ทักษะการคิดเชิงอัลกอริทึม การเลือกโครงสร้างข้อมูล และการแก้ปัญหาภายใต้เวลาจำกัด"
     },
     tags: ["Algorithms"],
-    links: []
+    links: [{ href: "images/icpc-certificate.webp", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } }]
   },
   {
     id: "unity2026", type: "award", year: 2026, color: "pink", icon: "fa-gamepad",
@@ -155,15 +221,51 @@ window.WORKS = [
     links: [{ href: "images/unity-certificate.webp", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } }]
   },
   {
-    id: "hackathon2024", type: "award", year: 2024, color: "green", icon: "fa-shield-halved",
+    id: "hackathon2023", type: "award", year: 2023, color: "green", icon: "fa-shield-halved",
     img: null,
-    badge: { en: "Participant 2024 💻", th: "ผู้เข้าร่วม 2024 💻" },
-    title: { en: "Basic Web Security & BangMod Hackathon", th: "Basic Web Security และ BangMod Hackathon" },
+    badge: { en: "Participant · High School 2023 🎒", th: "ผู้เข้าร่วม · สมัยมัธยม 2023 🎒" },
+    title: { en: "BangMod Hackathon 2023", th: "BangMod Hackathon 2023" },
     desc: {
-      en: "Completed the SECPlayground Web Security training and took part in the BangMod Hackathon, gaining hands-on experience in rapid prototyping and teamwork.",
-      th: "ผ่านการอบรม SECPlayground Web Security และเข้าร่วม BangMod Hackathon ได้ประสบการณ์ทำต้นแบบอย่างรวดเร็วและทำงานเป็นทีม"
+      en: "Took part in the BangMod Hackathon while in high school, gaining hands-on experience in rapid prototyping and teamwork. Also completed the SECPlayground Web Security training in 2024.",
+      th: "เข้าร่วม BangMod Hackathon ตอนเรียนมัธยม ได้ประสบการณ์ทำต้นแบบอย่างรวดเร็วและทำงานเป็นทีม และผ่านการอบรม SECPlayground Web Security ในปี 2024"
     },
-    tags: ["Web", "Teamwork"],
+    tags: ["Hackathon", "Teamwork"],
+    links: []
+  },
+  {
+    id: "smte2023", type: "award", year: 2023, color: "blue", icon: "fa-trophy",
+    img: null,
+    badge: { en: "Gold Medal · High School 🏅", th: "เหรียญทอง · สมัยมัธยม 🏅" },
+    title: { en: "SMTE Network Academic Presentation (Computer): Regional 1st Runner-up", th: "การแข่งขันนำเสนอผลงานวิชาการเครือข่าย SMTE สาขาคอมพิวเตอร์: รองชนะเลิศอันดับ 1 ระดับภาค" },
+    desc: {
+      en: "Led a team in the regional academic project presentation of the Science, Mathematics, Technology and Environment special-classroom network (Lower Northern region, 2023) and won the Gold Medal as 1st runner-up in the Computer category.",
+      th: "เป็นหัวหน้าทีมในการแข่งขันนำเสนอผลงานวิชาการของเครือข่ายห้องเรียนพิเศษวิทยาศาสตร์ คณิตศาสตร์ เทคโนโลยี และสิ่งแวดล้อม เขตภาคเหนือตอนล่าง ปี 2023 ได้รับเหรียญทอง รองชนะเลิศอันดับ 1 สาขาคอมพิวเตอร์"
+    },
+    tags: ["Leadership", "Presentation"],
+    links: []
+  },
+  {
+    id: "silpa2022", type: "award", year: 2022, color: "pink", icon: "fa-medal",
+    img: null,
+    badge: { en: "2 Gold Medals · High School 🥇", th: "2 เหรียญทอง · สมัยมัธยม 🥇" },
+    title: { en: "Student Arts & Crafts Competitions (District): Programming and Science Project", th: "งานศิลปหัตถกรรมนักเรียน ระดับเขต: เขียนโปรแกรมและโครงงานวิทยาศาสตร์" },
+    desc: {
+      en: "Won Gold Medals as 2nd runner-up in the Computer Programming competition for Grades 10-12 (70th edition) and in the Science Project competition for Grades 7-9 (69th edition, a flood-warning device).",
+      th: "ได้รับเหรียญทอง รองชนะเลิศอันดับ 2 การแข่งขันเขียนโปรแกรมด้วยภาษาคอมพิวเตอร์ ระดับชั้น ม.4-ม.6 (ครั้งที่ 70) และการประกวดโครงงานวิทยาศาสตร์ ระดับชั้น ม.1-ม.3 (ครั้งที่ 69) หัวข้อเครื่องเตือนภัยน้ำล้น"
+    },
+    tags: ["Programming", "Science Project"],
+    links: []
+  },
+  {
+    id: "engquest2023", type: "award", year: 2023, color: "purple", icon: "fa-gears",
+    img: null,
+    badge: { en: "Top 20 · High School 🚀", th: "20 ทีมสุดท้าย · สมัยมัธยม 🚀" },
+    title: { en: "Engineering Quest 2023: Top 20", th: "Engineering Quest 2023: 20 ทีมสุดท้าย" },
+    desc: {
+      en: "Reached the Top 20 of an engineering problem-solving contest run by the Faculty of Engineering at King Mongkut's University of Technology Thonburi (KMUTT), after passing the team selection round. Also ranked 978th of 17,848 participants in an online coding practice test.",
+      th: "เข้ารอบ 20 ทีมสุดท้ายของการแข่งขันตอบปัญหาวิศวกรรมศาสตร์ที่จัดโดยคณะวิศวกรรมศาสตร์ มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด) หลังผ่านรอบคัดเลือกทีม และได้อันดับที่ 978 จากผู้ทดสอบ 17,848 คนในแบบทดสอบเขียนโปรแกรมออนไลน์"
+    },
+    tags: ["Problem Solving"],
     links: []
   },
   {
