@@ -141,6 +141,28 @@
             font-size: 1rem;
         }
 
+        .action-btn {
+            margin: 6px 4px 0;
+            background-color: var(--accent-blue);
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 5px 0 #5a94b5;
+            transition: transform 0.1s, box-shadow 0.1s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        .action-btn:active {
+            transform: translateY(5px);
+            box-shadow: 0 0 0 #5a94b5;
+        }
+
         .description-area h2 {
             color: var(--accent-blue);
             font-size: 1.5rem;
@@ -223,6 +245,10 @@
             <div class="action-section">
                 <div class="status-text" data-i18n="hs_status"></div>
                 <div class="status-text" data-i18n="hs_note" style="margin-top:8px;color:var(--text-muted);font-size:0.9rem"></div>
+                <div style="margin-top:10px">
+                    <a href="https://github.com/Baconkinh/FeederVision" target="_blank" rel="noopener" class="action-btn"><i class="fab fa-github"></i> Fish Detector</a>
+                    <a href="https://github.com/Baconkinh/fire" target="_blank" rel="noopener" class="action-btn"><i class="fab fa-github"></i> Fire Alarm</a>
+                </div>
             </div>
 
             <div class="description-area">

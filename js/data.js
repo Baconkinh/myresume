@@ -181,6 +181,30 @@ window.WORKS = [
     tags: ["Python", "YOLOv5", "Arduino"],
     links: [{ href: "project_hsprojects.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
   },
+  {
+    id: "pixeldressup", type: "project", year: 2026, color: "pink", icon: "fa-shirt",
+    img: "images/pixel-dressup-screenshot.webp",
+    badge: { en: "Just for Fun 🎀", th: "ทำเล่นๆ 🎀" },
+    title: { en: "Pixel Dress-Up", th: "Pixel Dress-Up เกมแต่งตัวพิกเซล" },
+    desc: {
+      en: "A cute 8-bit pixel-art dress-up game that runs entirely in the browser from a single HTML file — no install needed. Mix and match faces, hairstyles, 30 outfits, head accessories and backgrounds with an HSB color picker, then save a picture of the result.",
+      th: "เกมแต่งตัวตัวละครพิกเซลอาร์ต 8-bit เล่นได้ในเบราว์เซอร์จากไฟล์ HTML ไฟล์เดียว ไม่ต้องติดตั้งอะไร เลือกหน้าตา ทรงผม ชุด 30 แบบ ของแต่งหัว และฉากหลังได้ พร้อมจานสี HSB ปรับสีได้เอง แล้วบันทึกรูปผลลัพธ์ได้เลย"
+    },
+    tags: ["JavaScript", "HTML/CSS", "Game Dev"],
+    links: [{ href: "project_pixeldressup.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
+  {
+    id: "bookapi", type: "project", year: 2026, color: "purple", icon: "fa-book",
+    img: null,
+    badge: { en: "Full-Stack Practice 📚", th: "ฝึก Full-Stack 📚" },
+    title: { en: "Book Store: React Frontend + Flask API with 3 Auth Methods", th: "ระบบร้านหนังสือ: React + Flask API ลองทำ Auth 3 แบบ" },
+    desc: {
+      en: "A small full-stack practice project: a React frontend showing a book catalog, backed by a Flask REST API. Built three separate versions of the API to compare authentication approaches: API-key based, session-based login, and JWT.",
+      th: "โปรเจกต์ฝึก full-stack เล็กๆ ทำหน้าเว็บ React แสดงรายการหนังสือ เชื่อมกับ Flask REST API โดยทำ API ขึ้น 3 เวอร์ชันเพื่อเทียบวิธียืนยันตัวตนแบบต่างๆ ได้แก่ API key, session login และ JWT"
+    },
+    tags: ["React", "Flask", "Python", "Auth"],
+    links: [{ href: "project_bookapi.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
+  },
 
   /* -------------------------- AWARDS -------------------------- */
   {
@@ -222,7 +246,7 @@ window.WORKS = [
   },
   {
     id: "hackathon2023", type: "award", year: 2023, color: "green", icon: "fa-shield-halved",
-    img: null,
+    img: "images/hackathon2023-certificate.webp",
     badge: { en: "Participant · High School 2023 🎒", th: "ผู้เข้าร่วม · สมัยมัธยม 2023 🎒" },
     title: { en: "BangMod Hackathon 2023", th: "BangMod Hackathon 2023" },
     desc: {
@@ -230,7 +254,7 @@ window.WORKS = [
       th: "เข้าร่วม BangMod Hackathon ตอนเรียนมัธยม ได้ประสบการณ์ทำต้นแบบอย่างรวดเร็วและทำงานเป็นทีม และผ่านการอบรม SECPlayground Web Security ในปี 2024"
     },
     tags: ["Hackathon", "Teamwork"],
-    links: []
+    links: [{ href: "images/hackathon2023-certificate.webp", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } }]
   },
   {
     id: "smte2023", type: "award", year: 2023, color: "blue", icon: "fa-trophy",
@@ -245,6 +269,19 @@ window.WORKS = [
     links: []
   },
   {
+    id: "physicsbattle2023", type: "award", year: 2023, color: "green", icon: "fa-atom",
+    img: "images/physics-battle-certificate.webp",
+    badge: { en: "Bronze Medal · High School 🥉", th: "เหรียญทองแดง · สมัยมัธยม 🥉" },
+    title: { en: "Physics Battle Problem Presentation (SMTE Network): Bronze Medal", th: "การนำเสนอโจทย์ฟิสิกส์สัประยุทธ์ เครือข่าย SMTE: เหรียญทองแดง" },
+    desc: {
+      en: "Won a Bronze Medal in the Physics Battle problem-presentation activity, a regional event for schools in the Lower Northern SMTE (Science-Math-Technology-Environment) special-classroom network, held at Tak Pittayakhom School.",
+      th: "ได้รับเหรียญทองแดงในกิจกรรมการนำเสนอโจทย์ฟิสิกส์สัประยุทธ์ ของโรงเรียนในเครือข่ายโครงการห้องเรียนพิเศษ SMTE เครือข่ายภาคเหนือตอนล่าง จัดที่โรงเรียนตากพิทยาคม"
+    },
+    tags: ["Physics", "Teamwork"],
+    links: [{ href: "images/physics-battle-certificate.webp", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } }]
+  },
+
+  {
     id: "silpa2022", type: "award", year: 2022, color: "pink", icon: "fa-medal",
     img: null,
     badge: { en: "2 Gold Medals · High School 🥇", th: "2 เหรียญทอง · สมัยมัธยม 🥇" },
@@ -258,7 +295,7 @@ window.WORKS = [
   },
   {
     id: "engquest2023", type: "award", year: 2023, color: "purple", icon: "fa-gears",
-    img: null,
+    img: "images/engineering-quest-certificate.webp",
     badge: { en: "Top 20 · High School 🚀", th: "20 ทีมสุดท้าย · สมัยมัธยม 🚀" },
     title: { en: "Engineering Quest 2023: Top 20", th: "Engineering Quest 2023: 20 ทีมสุดท้าย" },
     desc: {
@@ -266,7 +303,7 @@ window.WORKS = [
       th: "เข้ารอบ 20 ทีมสุดท้ายของการแข่งขันตอบปัญหาวิศวกรรมศาสตร์ที่จัดโดยคณะวิศวกรรมศาสตร์ มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด) หลังผ่านรอบคัดเลือกทีม และได้อันดับที่ 978 จากผู้ทดสอบ 17,848 คนในแบบทดสอบเขียนโปรแกรมออนไลน์"
     },
     tags: ["Problem Solving"],
-    links: []
+    links: [{ href: "images/engineering-quest-certificate.webp", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } }]
   },
   {
     id: "itspecialist", type: "award", year: 2026, color: "blue", icon: "fa-certificate",
@@ -282,5 +319,17 @@ window.WORKS = [
       { href: "docs/it-specialist-software-development-certificate.pdf", icon: "fa-certificate", blank: true, label: { en: "View Certificate", th: "ดูใบรับรอง" } },
       { href: "docs/it-specialist-score-report-redacted.pdf", icon: "fa-file-pdf", blank: true, label: { en: "Score Report (redacted)", th: "รายงานคะแนน (ปกปิดข้อมูลส่วนตัว)" } }
     ]
+  },
+  {
+    id: "certifications", type: "award", year: null, color: "purple", icon: "fa-graduation-cap",
+    img: null,
+    badge: { en: "14 items · 2020–2023 🎓", th: "14 รายการ · 2020–2023 🎓" },
+    title: { en: "Online Courses, Workshops & Other Certificates", th: "คอร์สออนไลน์ เวิร์กชอป และใบรับรองอื่นๆ" },
+    desc: {
+      en: "A collection of shorter online courses, workshops, camps and competition-participation certificates picked up along the way — mostly during high school.",
+      th: "รวมคอร์สออนไลน์ เวิร์กชอป ค่าย และใบรับรองการเข้าร่วมแข่งขันสั้นๆ ที่สะสมมาเรื่อยๆ ส่วนใหญ่สมัยมัธยม"
+    },
+    tags: ["Self-learning"],
+    links: [{ href: "project_certifications.html", icon: "fa-arrow-right", label: { en: "View All", th: "ดูทั้งหมด" } }]
   }
 ];

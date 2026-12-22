@@ -216,5 +216,60 @@ window.STR = {
   hs_v_period: { en: "High School", th: "สมัยมัธยมศึกษา" },
   hs_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
   hs_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
-  hs_v_type:   { en: "Personal / School Assignments", th: "ทำเล่น / งานโรงเรียน" }
+  hs_v_type:   { en: "Personal / School Assignments", th: "ทำเล่น / งานโรงเรียน" },
+
+  // ---------- Pixel Dress-Up ----------
+  pd_sub:    { en: "A cute 8-bit pixel dress-up game 🎀", th: "เกมแต่งตัวพิกเซลน่ารักๆ 🎀" },
+  pd_status: { en: "🎀 Single-file HTML game, no install needed — try it below", th: "🎀 เกมไฟล์เดียว ไม่ต้องติดตั้ง ลองเล่นได้เลยด้านล่าง" },
+  pd_p1: {
+    en: "A little dress-up game made purely for fun: pick a face, skin tone, front/back hairstyles, and mix and match from 30 outfits. The whole game lives in one self-contained <code>index.html</code> file and runs straight in the browser.",
+    th: "เกมแต่งตัวตัวละครเล็กๆ ที่ทำขึ้นเพื่อความสนุกล้วนๆ เลือกหน้าตา สีผิว ทรงผมหน้า-หลัง และชุดได้ถึง 30 แบบ ทั้งเกมอยู่ในไฟล์ <code>index.html</code> ไฟล์เดียว เปิดเล่นในเบราว์เซอร์ได้ทันที"
+  },
+  pd_p2: {
+    en: "Extras include head accessories (bows, cat ears, halos, witch hats), a full HSB color picker to recolor anything, swappable backgrounds, a randomize button, and a one-click way to save a picture of your character.",
+    th: "มีของแต่งหัวให้เลือก เช่น โบว์ หูแมว ฮาโล หมวกแม่มด มีจานสี HSB ปรับสีได้ทุกส่วน เปลี่ยนฉากหลังได้ มีปุ่มสุ่ม และปุ่มบันทึกรูปตัวละครได้ในคลิกเดียว"
+  },
+  pd_f_h: { en: "Features", th: "ความสามารถ" },
+  pd_f1: { en: "Separate front-hair / back-hair layers, mix-and-match for any gender", th: "ผมหน้ากับผมหลังแยกชั้นกัน ผสมได้ทุกแบบไม่จำกัดเพศ" },
+  pd_f2: { en: "30 outfits, with a separate mode to mix tops, bottoms and shoes", th: "ชุด 30 แบบ พร้อมโหมดแยกจับคู่เสื้อ กางเกง/กระโปรง และรองเท้าเอง" },
+  pd_f3: { en: "Full HSB color picker for recoloring hair, skin, clothes and more", th: "จานสี HSB ปรับสีผม ผิว เสื้อผ้า และอื่นๆ ได้ตามใจ" },
+  pd_f4: { en: "Save-a-picture button to export your finished character", th: "ปุ่มบันทึกรูปตัวละครที่แต่งเสร็จแล้ว" },
+  pd_k_tools: { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  pd_k_type:  { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  pd_v_type:  { en: "Personal / For Fun", th: "ทำเล่นๆ ส่วนตัว" },
+  pd_play:    { en: "Play the Game", th: "เล่นเกม" },
+
+  // ---------- Book Store: React + Flask Auth demo ----------
+  ba_sub:    { en: "React frontend + Flask API, comparing 3 auth methods 📚", th: "React + Flask API ลองเทียบวิธียืนยันตัวตน 3 แบบ 📚" },
+  ba_status: { en: "📚 Full-stack practice project — frontend and API in separate repos", th: "📚 โปรเจกต์ฝึก full-stack — แยก repo หน้าเว็บกับ API" },
+  ba_p1: {
+    en: "A small practice project to learn full-stack web development: a React frontend that lists books (title, author, price, cover image) fetched from a Flask REST API.",
+    th: "โปรเจกต์ฝึกเขียนเว็บแบบ full-stack ทำหน้าเว็บด้วย React แสดงรายการหนังสือ (ชื่อเรื่อง ผู้แต่ง ราคา รูปปก) โดยดึงข้อมูลจาก Flask REST API"
+  },
+  ba_p2: {
+    en: "Built the API in three versions to compare authentication approaches side by side: a simple API-key check, a traditional session-based login, and a JWT-based login.",
+    th: "ทำ API ขึ้นมา 3 เวอร์ชันเพื่อเทียบวิธียืนยันตัวตนแบบต่างๆ ได้แก่ การตรวจสอบด้วย API key แบบง่าย, การล็อกอินแบบ session ทั่วไป และการล็อกอินด้วย JWT"
+  },
+  ba_f_h: { en: "Parts", th: "ส่วนประกอบ" },
+  ba_f1: { en: "<strong>Frontend:</strong> React (Vite) app showing a book catalog by category", th: "<strong>Frontend:</strong> แอป React (Vite) แสดงรายการหนังสือแยกตามหมวดหมู่" },
+  ba_f2: { en: "<strong>API — API Key:</strong> simplest auth, a fixed key checked on each request", th: "<strong>API — API Key:</strong> วิธีง่ายที่สุด ตรวจคีย์คงที่ทุกครั้งที่เรียก" },
+  ba_f3: { en: "<strong>API — Session:</strong> classic login that stores session state on the server", th: "<strong>API — Session:</strong> ล็อกอินแบบดั้งเดิม เก็บสถานะ session ไว้ที่เซิร์ฟเวอร์" },
+  ba_f4: { en: "<strong>API — JWT:</strong> stateless login using a signed JSON Web Token", th: "<strong>API — JWT:</strong> ล็อกอินแบบไม่เก็บสถานะ ใช้ JSON Web Token เซ็นกำกับ" },
+  ba_k_tools: { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
+  ba_k_type:  { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
+  ba_v_type:  { en: "Personal / Practice Project", th: "ฝึกฝนส่วนตัว" },
+
+  // ---------- Certifications list page ----------
+  cert_sub: { en: "Online courses, workshops & other certificates 🎓", th: "คอร์สออนไลน์ เวิร์กชอป และใบรับรองอื่นๆ 🎓" },
+  cert_status: { en: "🎓 A collection picked up along the way — mostly during high school", th: "🎓 สะสมมาเรื่อยๆ ส่วนใหญ่สมัยมัธยม" },
+  cert_p1: {
+    en: "Shorter courses, workshops, camps and competition-participation certificates that don't each need their own project card, listed here together.",
+    th: "คอร์สสั้นๆ เวิร์กชอป ค่าย และใบรับรองการเข้าร่วมแข่งขัน ที่ไม่ได้ทำเป็นการ์ดเดี่ยวๆ ขอรวมไว้ในหน้านี้ที่เดียว"
+  },
+  cert_g_courses: { en: "🖥️ Online Courses & MOOCs", th: "🖥️ คอร์สออนไลน์ / MOOC" },
+  cert_g_workshops: { en: "🔬 Workshops & Camps", th: "🔬 เวิร์กชอปและค่าย" },
+  cert_g_comp: { en: "🏁 Competitions & Assessments", th: "🏁 การแข่งขันและแบบประเมิน" },
+  cert_g_other: { en: "📎 Other", th: "📎 อื่นๆ" },
+  cert_col_name: { en: "Course / Activity", th: "คอร์ส / กิจกรรม" },
+  cert_col_date: { en: "Date", th: "วันที่" }
 };

@@ -141,6 +141,28 @@
             font-size: 1rem;
         }
 
+        .action-btn {
+            margin-top: 14px;
+            background-color: var(--accent-blue);
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 5px 0 #5a94b5;
+            transition: transform 0.1s, box-shadow 0.1s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        .action-btn:active {
+            transform: translateY(5px);
+            box-shadow: 0 0 0 #5a94b5;
+        }
+
         .description-area h2 {
             color: var(--accent-blue);
             font-size: 1.5rem;
@@ -223,6 +245,7 @@
             <div class="action-section">
                 <div class="status-text" data-i18n="es_status"></div>
                 <div class="status-text" data-i18n="es_shots" style="margin-top:8px;color:var(--text-muted);font-size:0.9rem"></div>
+                <div><a href="https://github.com/Baconkinh/embedded-system" target="_blank" rel="noopener" class="action-btn"><i class="fab fa-github"></i> <span data-i18n="view_source"></span></a></div>
             </div>
 
             <div class="description-area">
