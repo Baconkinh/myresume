@@ -206,7 +206,7 @@ window.STR = {
   // ---------- WEP/RC4 Keystream Attack Lab ----------
   wl_sub:    { en: "Cryptanalysis lab, Data Communications and Computer Networks 🔐", th: "แลปวิเคราะห์การเข้ารหัส วิชา Data Communications and Computer Networks 🔐" },
   wl_status: { en: "🔐 Written in Python & multi-threaded C++ — course lab", th: "🔐 เขียนด้วย Python และ C++ แบบ multi-threaded — แลปในวิชา" },
-  wl_note:   { en: "⚠️ The lab's own data and solution code are kept private, since the same exercise may be reused for future classes.", th: "⚠️ ข้อมูลโจทย์และโค้ดคำตอบไม่เปิดเผย เผื่ออาจารย์นำโจทย์เดิมไปใช้สอนรุ่นถัดไป" },
+  wl_shot_cap: { en: "Wireshark capture of the 802.11 WEP shared-key authentication handshake, showing the challenge text used to recover the RC4 keystream.", th: "ภาพจาก Wireshark ขณะดักจับขั้นตอน WEP shared-key authentication แสดง challenge text ที่นำไปใช้หา RC4 keystream" },
   wl_p1: {
     en: "A lab exploring how the <strong>WEP</strong> wireless security protocol can be broken through its use of <strong>RC4</strong> stream cipher. Given a known plaintext/ciphertext pair, the RC4 keystream can be recovered simply by XOR-ing the two together.",
     th: "แลปที่สำรวจจุดอ่อนของโปรโตคอลความปลอดภัยไร้สาย <strong>WEP</strong> ซึ่งเกิดจากการใช้ stream cipher แบบ <strong>RC4</strong> เมื่อรู้คู่ plaintext/ciphertext ก็สามารถดึง RC4 keystream ออกมาได้ด้วยการ XOR ทั้งสองค่าเข้าด้วยกัน"

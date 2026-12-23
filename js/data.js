@@ -158,7 +158,7 @@ window.WORKS = [
 
   {
     id: "wep-rc4-lab", type: "project", year: 2026, color: "blue", icon: "fa-lock",
-    img: null,
+    img: "images/wep-rc4-wireshark.webp",
     badge: { en: "Course Lab", th: "แลปในวิชา" },
     title: { en: "WEP/RC4 Keystream Attack Lab", th: "แลปโจมตี WEP/RC4 หา Pre-shared Key" },
     desc: {
