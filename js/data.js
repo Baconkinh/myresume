@@ -145,7 +145,7 @@ window.WORKS = [
   },
   {
     id: "cachesim", type: "project", year: 2026, color: "purple", icon: "fa-memory",
-    img: null,
+    img: "images/cachesim-screenshot-1.webp",
     badge: { en: "Computer Architecture 🧠", th: "สถาปัตยกรรมคอมพิวเตอร์ 🧠" },
     title: { en: "Advanced Hardware Cache Simulator", th: "Advanced Hardware Cache Simulator" },
     desc: {
@@ -192,18 +192,6 @@ window.WORKS = [
     },
     tags: ["JavaScript", "HTML/CSS", "Game Dev"],
     links: [{ href: "project_pixeldressup.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
-  },
-  {
-    id: "bookapi", type: "project", year: 2026, color: "purple", icon: "fa-book",
-    img: null,
-    badge: { en: "Full-Stack Practice 📚", th: "ฝึก Full-Stack 📚" },
-    title: { en: "Book Store: React Frontend + Flask API with 3 Auth Methods", th: "ระบบร้านหนังสือ: React + Flask API ลองทำ Auth 3 แบบ" },
-    desc: {
-      en: "A small full-stack practice project: a React frontend showing a book catalog, backed by a Flask REST API. Built three separate versions of the API to compare authentication approaches: API-key based, session-based login, and JWT.",
-      th: "โปรเจกต์ฝึก full-stack เล็กๆ ทำหน้าเว็บ React แสดงรายการหนังสือ เชื่อมกับ Flask REST API โดยทำ API ขึ้น 3 เวอร์ชันเพื่อเทียบวิธียืนยันตัวตนแบบต่างๆ ได้แก่ API key, session login และ JWT"
-    },
-    tags: ["React", "Flask", "Python", "Auth"],
-    links: [{ href: "project_bookapi.html", icon: "fa-arrow-right", label: { en: "Explore Project", th: "ดูรายละเอียด" } }]
   },
 
   /* -------------------------- AWARDS -------------------------- */
@@ -307,7 +295,7 @@ window.WORKS = [
   },
   {
     id: "itspecialist", type: "award", year: 2026, color: "blue", icon: "fa-certificate",
-    img: null,
+    img: "images/it-specialist-certificate.webp",
     badge: { en: "Perfect Score 1000/1000 🏆", th: "คะแนนเต็ม 1000/1000 🏆" },
     title: { en: "Information Technology Specialist: Software Development", th: "Information Technology Specialist: Software Development" },
     desc: {

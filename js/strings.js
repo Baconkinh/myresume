@@ -156,7 +156,8 @@ window.STR = {
   // ---------- Advanced Hardware Cache Simulator ----------
   cs_sub:    { en: "Interactive CPU Cache Memory Simulator, group project 🧠", th: "เครื่องมือจำลองหน่วยความจำแคช CPU แบบโต้ตอบ โปรเจกต์กลุ่ม 🧠" },
   cs_status: { en: "🧠 Built with Python & Streamlit — group project", th: "🧠 พัฒนาด้วย Python และ Streamlit — โปรเจกต์กลุ่ม" },
-  cs_shots:  { en: "📷 Dashboard screenshots and source link coming soon.", th: "📷 ภาพหน้าจอแดชบอร์ดและลิงก์ซอร์สโค้ดจะเพิ่มภายหลัง" },
+  cs_shots:  { en: "📷 Source code link coming soon.", th: "📷 ลิงก์ซอร์สโค้ดจะเพิ่มภายหลัง" },
+  cs_g_h:    { en: "Screenshots", th: "ภาพหน้าจอ" },
   cs_p1: {
     en: "An interactive web tool built with <strong>Python</strong> and <strong>Streamlit</strong> that simulates CPU cache memory for learning purposes, developed as a group project for Computer Architecture and Organization.",
     th: "เครื่องมือเว็บแบบโต้ตอบที่พัฒนาด้วย <strong>Python</strong> และ <strong>Streamlit</strong> เพื่อจำลองหน่วยความจำแคชของ CPU สำหรับการเรียนรู้ เป็นโปรเจกต์กลุ่มของวิชาสถาปัตยกรรมคอมพิวเตอร์และการจัดองค์การ"
@@ -175,6 +176,32 @@ window.STR = {
   cs_k_tools:  { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
   cs_k_type:   { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
   cs_v_type:   { en: "Educational Web Tool (Group Project, Course Work)", th: "เว็บทูลเพื่อการเรียนรู้ (โปรเจกต์กลุ่ม, งานในวิชาเรียน)" },
+
+  cs_th_h: { en: "Theoretical Background", th: "ทฤษฎีที่เกี่ยวข้อง" },
+  cs_th_intro: {
+    en: "The simulator exists to make a hardware concept you normally can't see — cache behavior — visible and interactive. Here's the theory behind it, in short.",
+    th: "ตัวจำลองนี้ถูกสร้างขึ้นเพื่อทำให้กลไกของฮาร์ดแวร์ที่ปกติมองไม่เห็นด้วยตาเปล่า อย่างพฤติกรรมของแคช กลายเป็นสิ่งที่มองเห็นและโต้ตอบได้ ด้านล่างนี้คือสรุปทฤษฎีที่อยู่เบื้องหลัง"
+  },
+  cs_th_why_h: { en: "Why Cache Exists", th: "ทำไมคอมพิวเตอร์ต้องมีแคช" },
+  cs_th_why: {
+    en: "CPU speed has grown far faster than main memory (DRAM) speed over the decades, opening up a widening gap known as the \"memory wall.\" Without cache, a CPU with an ideal CPI of 1.0 could lose 63–77% of its time just stalling for memory. Cache is a small, fast layer of memory inserted between the CPU and main memory to close that gap, relying on a pattern in how programs access memory called <strong>locality of reference</strong>.",
+    th: "ตลอดหลายทศวรรษที่ผ่านมา CPU พัฒนาเร็วขึ้นมากกว่าหน่วยความจำหลัก (DRAM) มาก จนเกิดช่องว่างที่เรียกว่า \"Memory Wall\" หากไม่มีแคช แม้ CPU จะมี CPI พื้นฐานเพียง 1.0 ก็อาจต้องเสียเวลากว่า 63-77% ไปกับการรอข้อมูลจากหน่วยความจำ แคชคือหน่วยความจำขนาดเล็กแต่เร็ว ที่แทรกอยู่ระหว่าง CPU กับหน่วยความจำหลักเพื่อลดช่องว่างนี้ โดยอาศัยพฤติกรรมการเข้าถึงข้อมูลของโปรแกรมที่เรียกว่า <strong>Locality of Reference</strong>"
+  },
+  cs_th_loc_h: { en: "Locality of Reference", th: "หลักการเดาใจคอมพิวเตอร์ (Locality of Reference)" },
+  cs_th_loc1: { en: "<strong>Spatial locality:</strong> accessing one address tends to be followed by accessing nearby addresses soon after — so cache fetches whole blocks of data, not single bytes.", th: "<strong>Spatial Locality:</strong> เมื่ออ้างอิงข้อมูลตำแหน่งหนึ่ง มักจะมีการอ้างอิงตำแหน่งที่อยู่ติดกันตามมาไม่ช้า แคชจึงดึงข้อมูลมาทีละ \"บล็อก\" แทนที่จะดึงทีละไบต์" },
+  cs_th_loc2: { en: "<strong>Temporal locality:</strong> data that was just used is likely to be used again soon (e.g. a loop variable) — so cache keeps recently used data around instead of discarding it immediately.", th: "<strong>Temporal Locality:</strong> ข้อมูลที่เพิ่งถูกใช้ไป มีแนวโน้มสูงที่จะถูกเรียกใช้ซ้ำอีกในไม่ช้า (เช่น ตัวแปรในวงลูป) แคชจึงเก็บข้อมูลที่เพิ่งใช้ไว้แทนที่จะทิ้งทันที" },
+  cs_th_place_h: { en: "Cache Placement Strategies", th: "กลยุทธ์การจัดวางข้อมูลในแคช" },
+  cs_th_place1: { en: "<strong>Direct Mapped:</strong> each memory block maps to exactly one cache slot, via <code>block address mod number of blocks</code>. Simple and fast, but two addresses that map to the same slot keep evicting each other (thrashing), causing extra \"conflict misses.\"", th: "<strong>Direct Mapped:</strong> แต่ละบล็อกข้อมูลถูกกำหนดให้มีที่อยู่ในแคชได้เพียงตำแหน่งเดียว คำนวณจาก <code>block address mod จำนวนบล็อกในแคช</code> ออกแบบง่ายและเร็ว แต่ถ้าสองที่อยู่ตกช่องเดียวกันพอดี จะเกิดการเขียนทับสลับกันไปมา (Thrashing) ทำให้ Miss Rate สูงขึ้น (Conflict Miss)" },
+  cs_th_place2: { en: "<strong>Fully Associative:</strong> a block can go in any free slot at all, searched in parallel against every slot's tag. Flexible and avoids conflict misses, but needs a comparator per slot — hardware cost explodes as the cache grows, so it's only practical for small caches.", th: "<strong>Fully Associative:</strong> บล็อกข้อมูลสามารถไปอยู่ที่ช่องไหนก็ได้ในแคช โดยค้นหาแบบขนานเทียบ Tag กับทุกช่องพร้อมกัน ยืดหยุ่นและไม่เกิด Conflict Miss แต่ต้องใช้วงจรเปรียบเทียบ (Comparator) ต่อช่อง ทำให้ต้นทุนฮาร์ดแวร์สูงมากเมื่อแคชมีขนาดใหญ่ จึงเหมาะกับแคชขนาดเล็กเท่านั้น" },
+  cs_th_place3: { en: "<strong>Set-Associative (N-way):</strong> a middle ground — the cache is split into sets via <code>block number mod number of sets</code>, and within a set of N slots, placement works like fully associative. This is what most real CPU caches use.", th: "<strong>Set-Associative (N-way):</strong> จุดกึ่งกลางระหว่างสองแบบข้างต้น โดยแบ่งแคชออกเป็น \"Set\" ตามสมการ <code>block number mod จำนวน Set</code> แล้วภายใน Set ที่มี N ช่อง จะทำงานแบบ Fully Associative เป็นรูปแบบที่แคชจริงของ CPU ส่วนใหญ่ใช้งาน" },
+  cs_th_assoc_note: { en: "Benchmark data (SPEC CPU2000) shows diminishing returns: going from direct-mapped to 2-way cuts the miss rate by ~2%, but 4-way to 8-way only gains ~0.2% — while each added \"way\" needs more comparators and a bigger multiplexer, which slows down hit time. It's a real engineering trade-off, not a free win.", th: "ข้อมูลจากการทดสอบมาตรฐาน (SPEC CPU2000) แสดงให้เห็นว่าผลตอบแทนลดลงเรื่อยๆ: การอัปเกรดจาก Direct Mapped เป็น 2-way ช่วยลด Miss Rate ได้ราว 2% แต่จาก 4-way เป็น 8-way ลดได้เพียง ~0.2% เท่านั้น ในขณะที่ยิ่งเพิ่ม \"way\" ยิ่งต้องใช้วงจรเปรียบเทียบและ Multiplexer มากขึ้น ซึ่งทำให้ Hit Time ช้าลง จึงเป็นการแลกเปลี่ยนทางวิศวกรรมจริงๆ ไม่ใช่ของฟรี" },
+  cs_th_addr_h: { en: "Address Translation & Valid Bit", th: "การแยกส่วน Memory Address และ Valid Bit" },
+  cs_th_addr: { en: "A memory address is split into three fields: the <strong>Tag</strong> (compared against what's stored, to confirm it's really the requested data), the <strong>Index</strong> (which set/slot to look in), and the <strong>Block Offset</strong> (which byte within the block). Each slot also carries a <strong>Valid Bit</strong> — on a freshly powered-on system the cache is full of meaningless leftover data, so a slot only counts as a hit when its tag matches <em>and</em> its valid bit is set.", th: "ที่อยู่หน่วยความจำ (Memory Address) จะถูกแยกออกเป็น 3 ส่วน ได้แก่ <strong>Tag</strong> (ใช้เทียบว่าข้อมูลที่เก็บไว้ตรงกับที่ร้องขอจริงหรือไม่) <strong>Index</strong> (ใช้ระบุว่าควรไปดูที่ Set/ช่องไหน) และ <strong>Block Offset</strong> (ใช้ระบุไบต์ภายในบล็อกนั้น) นอกจากนี้แต่ละช่องยังมี <strong>Valid Bit</strong> กำกับไว้ด้วย เพราะตอนเปิดเครื่องใหม่ๆ แคชจะเต็มไปด้วยข้อมูลขยะที่ไม่มีความหมาย จะนับว่าเป็น Hit ก็ต่อเมื่อ Tag ตรงกัน <em>และ</em> Valid Bit ถูกเปิดใช้งานด้วย" },
+  cs_th_policy_h: { en: "Replacement & Write Policies", th: "นโยบายการแทนที่และการเขียนข้อมูล" },
+  cs_th_policy1: { en: "<strong>Replacement policy</strong> (when a set is full and a new block must come in): <strong>Random</strong> just picks a victim at random — simple, cheap hardware; <strong>LRU (Least Recently Used)</strong> evicts whichever slot has gone longest without being touched, exploiting temporal locality for a better hit rate at the cost of extra bookkeeping.", th: "<strong>นโยบายการแทนที่ (Replacement Policy)</strong> ใช้ตัดสินใจเมื่อ Set เต็มและมีบล็อกใหม่ต้องการเข้ามา: <strong>Random</strong> คือการสุ่มเลือกบล็อกที่จะถูกเตะทิ้งแบบไร้กฎเกณฑ์ ออกแบบง่ายและใช้ฮาร์ดแวร์น้อย ส่วน <strong>LRU (Least Recently Used)</strong> จะเตะข้อมูลที่ไม่ถูกเรียกใช้นานที่สุดออกก่อน โดยอาศัยหลัก Temporal Locality ทำให้ Hit Rate ดีขึ้นแต่ต้องแลกกับวงจรติดตามประวัติการใช้งานที่ซับซ้อนขึ้น" },
+  cs_th_policy2: { en: "<strong>Write policy</strong> (what happens when the CPU writes data): <strong>Write-Through</strong> updates both cache and main memory immediately — simple and always consistent, but every write can cost ~100 cycles waiting on memory (often hidden with a write buffer); <strong>Write-Back</strong> updates only the cache and copies the change back to memory later, only when that block is evicted — much faster, since the CPU writes at cache speed without waiting on RAM.", th: "<strong>นโยบายการเขียนข้อมูล (Write Policy)</strong> กำหนดว่าจะเกิดอะไรขึ้นเมื่อ CPU เขียนข้อมูล: <strong>Write-Through</strong> จะอัปเดตทั้งแคชและหน่วยความจำหลักพร้อมกันทันที ทำให้ข้อมูลตรงกันเสมอแต่การเขียนแต่ละครั้งอาจต้องรอหน่วยความจำนานถึง ~100 clock cycles (มักแก้ด้วย Write Buffer) ส่วน <strong>Write-Back</strong> จะอัปเดตเฉพาะในแคชก่อน แล้วค่อยคัดลอกกลับไปหน่วยความจำหลักภายหลังตอนบล็อกนั้นถูกเตะออกเท่านั้น ทำให้เร็วกว่ามากเพราะ CPU เขียนข้อมูลด้วยความเร็วของแคชโดยไม่ต้องรอ RAM" },
+  cs_th_concl_h: { en: "Takeaway", th: "สรุป" },
+  cs_th_concl: { en: "There's no single \"perfect\" cache design — every choice (block size, associativity, replacement, write policy) is a trade-off between hit rate, hardware cost and access speed. Understanding this is what lets a hardware-aware developer write algorithms that are \"cache-friendly\" and actually get the performance the hardware can offer.", th: "ไม่มีสถาปัตยกรรมแคชแบบใดที่ \"สมบูรณ์แบบ\" ที่สุด ทุกการเลือก (ขนาดบล็อก, Associativity, นโยบายการแทนที่, นโยบายการเขียน) ล้วนเป็นการแลกเปลี่ยนระหว่าง Hit Rate ต้นทุนฮาร์ดแวร์ และความเร็วในการเข้าถึงข้อมูล การเข้าใจเรื่องนี้ช่วยให้นักพัฒนาที่เข้าใจฮาร์ดแวร์ เขียนอัลกอริทึมที่ \"เป็นมิตรกับแคช\" และดึงประสิทธิภาพของฮาร์ดแวร์ออกมาได้เต็มที่" },
 
   // ---------- WEP/RC4 Keystream Attack Lab ----------
   wl_sub:    { en: "Cryptanalysis lab, Data Communications and Computer Networks 🔐", th: "แลปวิเคราะห์การเข้ารหัส วิชา Data Communications and Computer Networks 🔐" },
@@ -238,26 +265,6 @@ window.STR = {
   pd_k_type:  { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
   pd_v_type:  { en: "Personal / For Fun", th: "ทำเล่นๆ ส่วนตัว" },
   pd_play:    { en: "Play the Game", th: "เล่นเกม" },
-
-  // ---------- Book Store: React + Flask Auth demo ----------
-  ba_sub:    { en: "React frontend + Flask API, comparing 3 auth methods 📚", th: "React + Flask API ลองเทียบวิธียืนยันตัวตน 3 แบบ 📚" },
-  ba_status: { en: "📚 Full-stack practice project — frontend and API in separate repos", th: "📚 โปรเจกต์ฝึก full-stack — แยก repo หน้าเว็บกับ API" },
-  ba_p1: {
-    en: "A small practice project to learn full-stack web development: a React frontend that lists books (title, author, price, cover image) fetched from a Flask REST API.",
-    th: "โปรเจกต์ฝึกเขียนเว็บแบบ full-stack ทำหน้าเว็บด้วย React แสดงรายการหนังสือ (ชื่อเรื่อง ผู้แต่ง ราคา รูปปก) โดยดึงข้อมูลจาก Flask REST API"
-  },
-  ba_p2: {
-    en: "Built the API in three versions to compare authentication approaches side by side: a simple API-key check, a traditional session-based login, and a JWT-based login.",
-    th: "ทำ API ขึ้นมา 3 เวอร์ชันเพื่อเทียบวิธียืนยันตัวตนแบบต่างๆ ได้แก่ การตรวจสอบด้วย API key แบบง่าย, การล็อกอินแบบ session ทั่วไป และการล็อกอินด้วย JWT"
-  },
-  ba_f_h: { en: "Parts", th: "ส่วนประกอบ" },
-  ba_f1: { en: "<strong>Frontend:</strong> React (Vite) app showing a book catalog by category", th: "<strong>Frontend:</strong> แอป React (Vite) แสดงรายการหนังสือแยกตามหมวดหมู่" },
-  ba_f2: { en: "<strong>API — API Key:</strong> simplest auth, a fixed key checked on each request", th: "<strong>API — API Key:</strong> วิธีง่ายที่สุด ตรวจคีย์คงที่ทุกครั้งที่เรียก" },
-  ba_f3: { en: "<strong>API — Session:</strong> classic login that stores session state on the server", th: "<strong>API — Session:</strong> ล็อกอินแบบดั้งเดิม เก็บสถานะ session ไว้ที่เซิร์ฟเวอร์" },
-  ba_f4: { en: "<strong>API — JWT:</strong> stateless login using a signed JSON Web Token", th: "<strong>API — JWT:</strong> ล็อกอินแบบไม่เก็บสถานะ ใช้ JSON Web Token เซ็นกำกับ" },
-  ba_k_tools: { en: "🛠️ Tools", th: "🛠️ เครื่องมือ" },
-  ba_k_type:  { en: "📌 Project type", th: "📌 ประเภทโปรเจกต์" },
-  ba_v_type:  { en: "Personal / Practice Project", th: "ฝึกฝนส่วนตัว" },
 
   // ---------- Certifications list page ----------
   cert_sub: { en: "Online courses, workshops & other certificates 🎓", th: "คอร์สออนไลน์ เวิร์กชอป และใบรับรองอื่นๆ 🎓" },
