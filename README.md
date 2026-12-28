@@ -3,6 +3,8 @@
 เว็บ static สองภาษา (TH/EN) เก็บผลงาน รางวัล และประสบการณ์ เรียง/กรองตามปีได้
 A bilingual static site that keeps all works and awards, sortable and filterable by year.
 
+🌐 **ดูเว็บจริง / Live site:** https://baconkinh.github.io/myresume/
+
 ## โครงสร้าง / Structure
 
 | ไฟล์ / File | หน้าที่ / Purpose |
