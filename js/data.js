@@ -24,7 +24,7 @@ window.EXPERIENCE = [
   {
     icon: "fa-robot",
     title: { en: "Robotics Instructor", th: "ผู้สอนหุ่นยนต์" },
-    org:   { en: "Quantummodus – Sriracha", th: "Quantummodus – ศรีราชา" },
+    org:   { en: "Quantum Motus Institute – Sriracha", th: "Quantum Motus Institute – ศรีราชา" },
     period:{ en: "Sep 2024 – Jun 2025", th: "ก.ย. 2024 – มิ.ย. 2025" },
     desc:  {
       en: "Instructed groups of about 8–10 children in fundamental robotics and programming concepts using LEGO education boards. Designed hands-on activities to foster logical thinking and problem-solving skills.",
