@@ -37,7 +37,7 @@ window.EDUCATION = [
   {
     icon: "fa-graduation-cap",
     title: { en: "Bachelor of Computer Engineering", th: "วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์" },
-    org:   { en: "Kasetsart University (Expected 2027)", th: "มหาวิทยาลัยเกษตรศาสตร์ (คาดว่าจบ 2027)" },
+    org:   { en: "Kasetsart University (Expected 2028)", th: "มหาวิทยาลัยเกษตรศาสตร์ (คาดว่าจบ 2028)" },
     desc:  {
       en: "Currently studying computer engineering, with a focus on software development and network architecture.",
       th: "กำลังศึกษาวิศวกรรมคอมพิวเตอร์ เน้นการพัฒนาซอฟต์แวร์และสถาปัตยกรรมเครือข่าย"
