@@ -46,7 +46,7 @@ window.EDUCATION = [
   {
     icon: "fa-graduation-cap",
     title: { en: "Master of Computer Engineering", th: "วิศวกรรมศาสตรมหาบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์" },
-    org:   { en: "Kasetsart University (Expected 2028)", th: "มหาวิทยาลัยเกษตรศาสตร์ (คาดว่าจบ 2028)" },
+    org:   { en: "Kasetsart University (Expected 2029)", th: "มหาวิทยาลัยเกษตรศาสตร์ (คาดว่าจบ 2029)" },
     desc:  {
       en: "Planned graduate continuation after the bachelor's degree, to pursue deeper specialization in computer engineering.",
       th: "แผนศึกษาต่อระดับบัณฑิตศึกษาหลังจบปริญญาตรี เพื่อเจาะลึกด้านวิศวกรรมคอมพิวเตอร์เพิ่มเติม"
